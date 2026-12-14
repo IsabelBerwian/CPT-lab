@@ -47,7 +47,7 @@ layout: splash
     </p>
 
     <a href="https://scholar.google.com/citations?hl=en&user=jKFZ1VgAAAAJ" class="btn" target="_blank">Google Scholar</a>
-    <a href="https://www.linkedin.com/in/hadeel-haj-ali-48b38a36b/" class="btn" target="_blank">LinkedIn</a>
+    <a href="https://www.linkedin.com/in/hadeel-haj-ali-phd-48b38a36b/" class="btn" target="_blank">LinkedIn</a>
   </div>
 
 </div>
