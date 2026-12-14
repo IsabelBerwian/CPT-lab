@@ -68,6 +68,8 @@ layout: splash
     <p>
     Her research interests centre on using computational approaches to understand the mechanisms underlying learning and memory, motivated by a broader interest in improving treatments for PTSD, anxiety and depression. Her current research focuses on the mechanisms underlying the spontaneous return of fear, and she contributes to behavioural, neuroimaging and clinical studies investigating selective maintenance and its effects on learning and memory.
     </p>
+
+    <a href="www.linkedin.com/in/emma-leger-24902726b" class="btn" target="_blank">LinkedIn</a>
   </div>
 
 </div>
