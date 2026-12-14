@@ -31,7 +31,30 @@ layout: splash
 
 ## Lab Members
 
-### Emma Leger (MSc Student)
+### Dr Hadil Haj Ali (Research Fellow)
+
+<div style="display: flex; align-items: flex-start; gap: 20px;">
+
+  <img src="{{ site.baseurl }}/images/hajali.jpg" style="width: 180px; height: 180px; object-fit: cover; border-radius: 8px; flex-shrink: 0;">
+
+  <div>
+    <p>
+    Hadil is a research fellow in Computational Psychiatry at the CAP Lab and the Max Planck UCL Centre. She holds a PhD in Experimental Psychology from University College London. Her background spans a range of methodologies (behavioural experiments, VR, physiological, neural, and computational) used to study affective decision-making.
+    </p>
+
+    <p>
+    She is interested in the mechanisms that underlie mental health disorders and drive changes in symptoms. She is pursuing this in the CAP Lab by developing behavioural paradigms with computational modelling, alongside a clinical trial to test interventions and the mechanisms through which they work.
+    </p>
+
+    <a href="https://scholar.google.com/citations?hl=en&user=jKFZ1VgAAAAJ" class="btn" target="_blank">Google Scholar</a>
+    <a href="https://www.linkedin.com/in/hadeel-haj-ali-48b38a36b/" class="btn" target="_blank">LinkedIn</a>
+  </div>
+
+</div>
+
+---
+
+### Emma Leger (Research Assistant)
 
 <div style="display: flex; align-items: flex-start; gap: 20px;">
 
@@ -39,45 +62,11 @@ layout: splash
 
   <div>
     <p>
-    Emma Leger is a Neuroscience MSc student at University College London, where she is completing her dissertation in Dr Isabel Berwian’s lab. Before UCL, she read Neuroscience at the University of St Andrews, where her interest in computational approaches to the brain first developed.
+    Emma Leger is a research assistant in the lab, where she also completed her MSc Neuroscience thesis. Prior to joining UCL, she read Neuroscience at the University of St Andrews, where she first developed an interest in computational approaches to understanding the brain.
     </p>
 
     <p>
-    Her research takes a computational approach to the mechanisms underlying the spontaneous return of fear, motivated by a broader interest in PTSD, particularly in supporting veterans. For her dissertation, she is testing whether the selective maintenance of aversive memories drives the return of fear, using emotional facial stimuli to examine whether more aversive content produces a stronger return. The work is currently being conducted in the general population, with plans to extend it to symptom-based samples in the future.
-    </p>
-  </div>
-
-</div>
-
----
-
-### Tiger Brown (MSc Student)
-
-<div style="display: flex; align-items: flex-start; gap: 20px;">
-
-  <img src="{{ site.baseurl }}/images/brown.jpeg" style="width: 180px; height: 180px; object-fit: cover; border-radius: 8px;">
-
-  <div>
-    <p>
-Tiger is currently completing a Master’s in Mental Health Sciences Research. He is working on research to improve treatment for anxiety disorders such as phobias and PTSD. This involves understanding why fear returns after some time and in different contexts. He previously worked in a mental health hospital. 
-
-    </p>
-  </div>
-
-</div>
-
-
----
-
-### Guntash Mangat (MSc Student)
-
-<div style="display: flex; align-items: flex-start; gap: 20px;">
-
-  <img src="{{ site.baseurl }}/images/mangat.jpg" style="width: 180px; height: 180px; object-fit: cover; border-radius: 8px;">
-
-  <div>
-    <p>
-    Guntash Mangat is an MSc Psychological Sciences student at UCL interested in applying computational methods to better understand human behaviour and mental health. The current project focuses on depression interventions, exploring how learning and decision-making abilities relate to patient characteristics and treatment outcomes.
+    Her research interests centre on using computational approaches to understand the mechanisms underlying learning and memory, motivated by a broader interest in improving treatments for PTSD, anxiety and depression. Her current research focuses on the mechanisms underlying the spontaneous return of fear, and she contributes to behavioural, neuroimaging and clinical studies investigating selective maintenance and its effects on learning and memory.
     </p>
   </div>
 
@@ -163,4 +152,14 @@ We collaborate with researchers across UCL and a range of international institut
 - Prof. Andrea Reiter (University of Würzburg)  
 - Prof. Ulrike Lüken (Humboldt University Berlin)  
 - Prof. Henrik Walter (Charité Berlin)  
+
+---
+
+## Alumni 
+
+### MSc Students
+
+- Tiger Brown
+- Guntash Mangat
+
 
