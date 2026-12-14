@@ -35,7 +35,7 @@ layout: splash
 
 <div style="display: flex; align-items: flex-start; gap: 20px;">
 
-  <img src="{{ site.baseurl }}/images/hajali.jpg" style="width: 180px; height: 180px; object-fit: cover; border-radius: 8px; flex-shrink: 0;">
+  <img src="{{ site.baseurl }}/images/hadil.jpg" style="width: 180px; height: 180px; object-fit: cover; border-radius: 8px; flex-shrink: 0;">
 
   <div>
     <p>
