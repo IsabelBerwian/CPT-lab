@@ -3,7 +3,7 @@ permalink: /
 layout: splash
 ---
 
-# Computational Psychotherapy Lab
+# Computational Approaches to Psychotherapy Lab
 
 How do interventions for affective disorders lead to change, how can they be improved, and how can we determine which intervention a specific individual will benefit from?
 
